@@ -1,36 +1,31 @@
-<h1 align="center">Andark · AI Builder</h1>
+<img src="assets/andark-banner.svg" width="100%" alt="Andark · AI Builder — agents, automation and apps">
 
-<p align="center">
-  I test coding agents, automation and free/cheap AI tools, then share what works.<br/>
-  Founder of <a href="https://x.com/NFT__Tracker">@NFT__Tracker</a>. Crypto roots, now building with AI.
+I’m Andark. I build Telegram tools and local-first apps, test coding agents and low-cost AI tools, and share what’s worth using. I came to AI from crypto, where I started [NFT Tracker](https://x.com/NFT__Tracker).
+
+[𝕏 @AndarkFomo](https://x.com/AndarkFomo) · [𝕏 @NFT__Tracker](https://x.com/NFT__Tracker)
+
+## Selected projects
+
+| Project | What it does |
+| :--- | :--- |
+| [**telegram-supervisor**](https://github.com/Anda4ka/telegram-supervisor) | Gives Telegram admins a moderation bot, an LLM assistant, and a workflow for reviewing and publishing posts. |
+| [**tg-serverless-guard**](https://github.com/Anda4ka/tg-serverless-guard) | Runs Telegram moderation and a Mini App admin dashboard on Telegram Serverless, without a separate VPS. |
+| [**MINTER**](https://github.com/Anda4ka/MINTER) | Provides Windows desktop and headless Linux editions of a Rust toolkit for OpenSea drops. |
+| [**llm-rag-agenty**](https://github.com/Anda4ka/llm-rag-agenty) | Russian translation of a hands-on course: build an LLM app, add retrieval, then build and evaluate a tool-using agent. |
+
+## Tools I build with
+
+<p>
+  <img src="https://img.shields.io/badge/Python-1b2738?style=flat-square&amp;logo=python&amp;logoColor=83f7c8" alt="Python">
+  <img src="https://img.shields.io/badge/JavaScript-1b2738?style=flat-square&amp;logo=javascript&amp;logoColor=83f7c8" alt="JavaScript">
+  <img src="https://img.shields.io/badge/TypeScript-1b2738?style=flat-square&amp;logo=typescript&amp;logoColor=83f7c8" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Rust-1b2738?style=flat-square&amp;logo=rust&amp;logoColor=83f7c8" alt="Rust">
+  <img src="https://img.shields.io/badge/Tauri-1b2738?style=flat-square&amp;logo=tauri&amp;logoColor=83f7c8" alt="Tauri">
+  <img src="https://img.shields.io/badge/PostgreSQL-1b2738?style=flat-square&amp;logo=postgresql&amp;logoColor=83f7c8" alt="PostgreSQL">
 </p>
 
-<p align="center">
-  <a href="https://x.com/AndarkFomo">𝕏 @AndarkFomo</a> ·
-  <a href="https://x.com/NFT__Tracker">𝕏 @NFT__Tracker</a>
-</p>
+## GitHub snapshot
 
----
+[<img src="assets/github-snapshot.svg" width="100%" alt="6 public repositories and 329 GitHub contributions in the year ending December 29, 2026">](https://github.com/Anda4ka#contributions)
 
-### What I build
-
-- 🤖 **AI agents & automation**: multi-agent systems that moderate, screen and write content.
-- 🛠️ **Desktop tools**: local-first apps in Rust + Tauri.
-- 📚 **Learning AI in public**: hands-on LLM, RAG and agent projects.
-
-### Featured projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| [**telegram-supervisor**](https://github.com/Anda4ka/telegram-supervisor) | Multi-agent platform for Telegram communities: moderation bot, LLM assistant and a content pipeline that screens, generates and reviews posts. | Python, PydanticAI, aiogram, PostgreSQL + pgvector |
-| [**llm-rag-agenty**](https://github.com/Anda4ka/llm-rag-agenty) | Hands-on course on LLMs, RAG and autonomous agents, from a first LLM call to production agents with tools, memory, evals and monitoring. Russian translation. | Python, TypeScript, LangGraph, MCP |
-| [**MINTER**](https://github.com/Anda4ka/MINTER) | Local Windows desktop app for OpenSea drop mints: encrypted vault, wallet groups, task queue and on-chain confirmation tracking. | Rust, Tauri 2 |
-| [**AutoRegi**](https://github.com/Anda4ka/AutoRegi) | Self-hosted Telegram bot that files user-submitted accounts into NFT allowlist forms, with a queue, per-project modules and a Mini App. | Python, Telegram Bot API |
-
-### Tools I work with
-
-`OpenCode` · `Codex CLI` · `Claude Code` · `Python` · `TypeScript` · `Rust`
-
-### Currently
-
-- Sharing AI builds, tool tests and free/cheap AI finds on [X](https://x.com/AndarkFomo).
+[Browse public repositories](https://github.com/Anda4ka?tab=repositories) · [See the contribution graph](https://github.com/Anda4ka#contributions)

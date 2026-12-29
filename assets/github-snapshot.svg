@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="156" viewBox="0 0 880 156" role="img" aria-labelledby="title">
+  <title id="title">GitHub snapshot on December 29, 2026: 6 public repositories and 329 contributions in the previous year</title>
+  <rect x="1" y="1" width="431" height="154" rx="15" fill="#101a29" stroke="#344458" stroke-width="2"/>
+  <rect x="448" y="1" width="431" height="154" rx="15" fill="#101a29" stroke="#344458" stroke-width="2"/>
+  <g fill="none" stroke="#83f7c8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 26h13v15H25a3 3 0 0 0 0 6h13M25 26a3 3 0 0 0-3 3v15m5-14h7"/>
+    <path d="M471 38h5l4-9 5 17 4-8h4"/>
+  </g>
+  <g font-family="system-ui, sans-serif">
+    <g fill="#f2f7ff" font-weight="650" font-size="21">
+      <text x="54" y="43">Public repositories</text>
+      <text x="503" y="43">GitHub contributions</text>
+    </g>
+    <g fill="#83f7c8" font-weight="740" font-size="51">
+      <text x="23" y="104">6</text>
+      <text x="471" y="104">329</text>
+    </g>
+    <g fill="#b7c8dd" font-size="17">
+      <text x="25" y="133">Owned by Anda4ka</text>
+      <text x="473" y="133">Past year · Dec 29, 2026 snapshot</text>
+    </g>
+  </g>
+</svg>
