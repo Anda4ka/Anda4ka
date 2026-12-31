@@ -1,4 +1,4 @@
-<img src="assets/andark-banner.svg" width="100%" alt="Andark · AI Builder — agents, automation and apps">
+<img src="assets/andark-banner.webp" width="100%" alt="Andark · AI Builder — agents, automation and apps">
 
 I’m Andark. I build Telegram tools and local-first apps, test coding agents and low-cost AI tools, and share what’s worth using. I came to AI from crypto, where I started [NFT Tracker](https://x.com/NFT__Tracker).
 
